@@ -1,0 +1,14 @@
+# Compiled Java files
+out/
+*.class
+
+# VS Code settings
+.vscode/
+
+# Local credentials
+.env
+config.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
